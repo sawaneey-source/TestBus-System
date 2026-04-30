@@ -1,0 +1,7 @@
+1309:                     ยืนยันการจอง</button>
+1784:                                 // ตกหล่นเพศแต่จองแล้ว ให้ขึ้นเป็นไอคอนคนทั่วไปสีขาว
+1831:                 // สีเขียว = จองแล้ว (กรอกในชีต) → เปิดได้ แก้ไขได้
+1847:                 btn.innerHTML = `🚀 จองที่นั่งที่เลือก (${selectedSeats.join(', ')})`;
+1870:                 document.getElementById('modal-seat-id').innerHTML = `<span>✏️</span> <span>ข้อมูลการจอง: ${targetSeatId}</span>`;
+1872:                 document.getElementById('modal-seat-id').innerHTML = `<span>🎫</span> <span>จองที่นั่ง: ${targetSeatId}</span>`;
+2008:                 'คุณต้องการแก้ไขข้อมูลการจองนี้ใช่หรือไม่? ข้อมูลเดิมจะถูกปลดล็อกเพื่อให้คุณพิมพ์แก้ไขได้',
